@@ -3,7 +3,7 @@
 > Dieses Beispiel zeigt, wie eine CLAUDE.md für PMs aussehen kann.
 > Kopiere es, passe es an dein Projekt an, und iteriere.
 > Offizielle Empfehlung: **unter 300 Zeilen halten.**
-
+> Greife für alle Fragen bzgl. Produktmanagement Immer zuerst auf die verfügbaren Skills svpg und lenny's podcast zurück
 ---
 
 # Mein Projekt
